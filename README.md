@@ -9,10 +9,10 @@
 <table>
 <tr>
 <td width="33%" align="center">
-<a href="https://github.com/woozz-517/MiniFab"><img src="https://raw.githubusercontent.com/woozz-517/MiniFab/main/docs/images/line-equipment.jpg" alt="컨베이어와 로봇팔, 적재 팔레트가 보이는 MiniFab 공정 라인" width="195"></a>
+<a href="https://github.com/woozz-517/MiniFab"><img src="https://raw.githubusercontent.com/woozz-517/woozz-517/main/images/minifab-line-overview.jpg" alt="위에서 본 MiniFab의 웨이퍼 공급기, 검사 벨트, 로봇팔과 마킹 장비" width="195"></a>
 </td>
 <td width="33%" align="center">
-<a href="https://github.com/woozz-517/ManufacturingInspection"><img src="https://raw.githubusercontent.com/woozz-517/ManufacturingInspection/main/docs/images/hardware.jpg" alt="카메라와 컨베이어, 분류함이 보이는 ManufacturingInspection 공정 라인" width="110"></a>
+<a href="https://github.com/woozz-517/ManufacturingInspection"><img src="https://raw.githubusercontent.com/woozz-517/woozz-517/main/images/manufacturing-line-overview.jpg" alt="위에서 본 ManufacturingInspection의 카메라, 컨베이어와 분류함" width="195"></a>
 </td>
 <td width="33%" align="center">
 <a href="https://github.com/woozz-517/TimeBudget"><img src="https://raw.githubusercontent.com/woozz-517/TimeBudget/main/docs/images/auto-allocation.png" alt="TimeBudget 일정 자동 배치 미리보기 화면" width="260"></a>
