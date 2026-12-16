@@ -1,21 +1,18 @@
 # 우지훈
 
-반도체 배관 설비 업무를 경험했습니다. 그 경험을 바탕으로 배관 압력 검사의 조건 입력, 판정, 결과 기록을 WinForms 시뮬레이터로 구현했습니다.
+반도체 현장에서 신규 장비의 배관 설치와 도통·가압 점검을 했습니다. 현장에서 화면으로 장비를 조작하는 모습을 보고 장비가 어떤 조건에서 움직이는지 궁금해졌고, 머신비전과 제어 소프트웨어를 배우기 시작했습니다.
 
-개발 프로젝트에서는 C#으로 장비 명령과 공정 상태를 관리하는 라인 컨트롤러를 만들고,
-C++·OpenCV로 전자 부품의 핀 누락을 검출했습니다.
-검사 결과와 이미지의 저장·조회는 ASP.NET Core와 MySQL로 구현했습니다.
-일정 관리 프로젝트에서는 가용시간과 마감일을 반영하는 자동 배치 로직과 미리보기·저장 기능을 맡았습니다.
+새로운 일을 맡으면 작업 순서와 단계마다 확인할 항목부터 정리합니다. 개발할 때도 장비가 움직이기 전에 어떤 신호를 확인해야 하는지, 이상이 생기면 작업자가 어떤 상태를 보고 운전을 재개할 수 있는지를 살핍니다.
 
 ## 주요 프로젝트
 
 <table>
 <tr>
 <td width="33%" align="center">
-<a href="https://github.com/woozz-517/MiniFab"><img src="https://raw.githubusercontent.com/woozz-517/MiniFab/main/docs/images/inspection-line.jpg" alt="로봇팔, 컨베이어, 운반 로봇으로 구성한 웨이퍼 모형 검사 라인" width="195"></a>
+<a href="https://github.com/woozz-517/MiniFab"><img src="https://raw.githubusercontent.com/woozz-517/MiniFab/main/docs/images/line-equipment.jpg" alt="컨베이어와 로봇팔, 적재 팔레트가 보이는 MiniFab 공정 라인" width="195"></a>
 </td>
 <td width="33%" align="center">
-<a href="https://github.com/woozz-517/ManufacturingInspection"><img src="https://raw.githubusercontent.com/woozz-517/ManufacturingInspection/main/docs/images/mfc-pin-defect.png" alt="전자 부품 핀 누락을 표시한 검사 화면" width="260"></a>
+<a href="https://github.com/woozz-517/ManufacturingInspection"><img src="https://raw.githubusercontent.com/woozz-517/ManufacturingInspection/main/docs/images/hardware.jpg" alt="카메라와 컨베이어, 분류함이 보이는 ManufacturingInspection 공정 라인" width="110"></a>
 </td>
 <td width="33%" align="center">
 <a href="https://github.com/woozz-517/TimeBudget"><img src="https://raw.githubusercontent.com/woozz-517/TimeBudget/main/docs/images/auto-allocation.png" alt="TimeBudget 일정 자동 배치 미리보기 화면" width="260"></a>
