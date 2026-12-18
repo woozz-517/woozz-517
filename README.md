@@ -27,8 +27,8 @@
 <td valign="top"><strong><a href="https://github.com/woozz-517/TimeBudget">TimeBudget</a></strong><br>가용시간과 마감일에 맞춰 작업을 나누고 남은 분량을 보여줍니다.<br><br><sub>C# · WinForms · MySQL</sub></td>
 </tr>
 <tr>
-<td align="center"><a href="https://github.com/woozz-517/MiniFab#demo">시연</a> · <a href="https://github.com/woozz-517/MiniFab#role">담당 업무</a> · <a href="https://github.com/woozz-517/MiniFab#history">개발 이력</a></td>
-<td align="center"><a href="https://github.com/woozz-517/ManufacturingInspection#demo">시연</a> · <a href="https://github.com/woozz-517/ManufacturingInspection#role">담당 업무</a> · <a href="https://github.com/woozz-517/ManufacturingInspection#history">개발 이력</a></td>
+<td align="center"><a href="https://www.youtube.com/watch?v=eWcBXXi4GRo"><strong>▶ 시연 영상 · 08:39</strong></a><br><a href="https://github.com/woozz-517/MiniFab#role">담당 업무</a> · <a href="https://github.com/woozz-517/MiniFab#history">개발 이력</a></td>
+<td align="center"><a href="https://www.youtube.com/watch?v=IWfzISdm600"><strong>▶ 시연 영상 · 06:25</strong></a><br><a href="https://github.com/woozz-517/ManufacturingInspection#role">담당 업무</a> · <a href="https://github.com/woozz-517/ManufacturingInspection#history">개발 이력</a></td>
 <td align="center"><a href="https://github.com/woozz-517/TimeBudget#demo">시연</a> · <a href="https://github.com/woozz-517/TimeBudget#role">담당 업무</a> · <a href="https://github.com/woozz-517/TimeBudget#history">개발 이력</a></td>
 </tr>
 </table>
