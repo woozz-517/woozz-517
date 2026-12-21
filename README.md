@@ -29,17 +29,17 @@
 <tr>
 <td align="center"><a href="https://www.youtube.com/watch?v=eWcBXXi4GRo"><strong>▶ 시연 영상 · 08:39</strong></a><br><a href="https://github.com/woozz-517/MiniFab#role">담당 업무</a> · <a href="https://github.com/woozz-517/MiniFab#history">개발 이력</a></td>
 <td align="center"><a href="https://www.youtube.com/watch?v=IWfzISdm600"><strong>▶ 시연 영상 · 06:25</strong></a><br><a href="https://github.com/woozz-517/Manufacturing#role">담당 업무</a> · <a href="https://github.com/woozz-517/Manufacturing#history">개발 이력</a></td>
-<td align="center"><a href="https://github.com/woozz-517/TimeBudget#demo">시연</a> · <a href="https://github.com/woozz-517/TimeBudget#role">담당 업무</a> · <a href="https://github.com/woozz-517/TimeBudget#history">개발 이력</a></td>
+<td align="center"><a href="https://www.youtube.com/watch?v=cgF_cvMFdVg"><strong>▶ 시연 영상 · 04:34</strong></a><br><a href="https://github.com/woozz-517/TimeBudget#role">담당 업무</a> · <a href="https://github.com/woozz-517/TimeBudget#history">개발 이력</a></td>
 </tr>
 </table>
 
 ## 📂 추가 프로젝트
 
-| 프로젝트 | 구현 내용 | 주요 기술 |
-| --- | --- | --- |
-| 🕹️ [PerfectPilot](https://github.com/woozz-517/PerfectPilot) | 실물 조종기로 비행하고 게임 상태를 LED와 부저로 전달 | C# · Godot .NET · Raspberry Pi |
-| 📦 [FleetFlow](https://github.com/woozz-517/FleetFlow) | 물류 로봇 4대의 창고 시뮬레이터에서 재고 예약과 불합격품 대체 출고 구현 | C++17 · SFML |
-| 📈 [PipePressureTest](https://github.com/woozz-517/PipePressureTest) | 배관 압력 검사의 조건 입력부터 판정과 이력 조회까지 재현 | C# · WinForms |
+| 프로젝트 | 구현 내용 | 주요 기술 | 시연 영상 |
+| --- | --- | --- | :---: |
+| 🕹️ [PerfectPilot](https://github.com/woozz-517/PerfectPilot) | 실물 조종기로 비행하고 게임 상태를 LED와 부저로 전달 | C# · Godot .NET · Raspberry Pi | [▶&nbsp;05:36](https://www.youtube.com/watch?v=7rziiV-6V5M "PerfectPilot YouTube 시연 영상") |
+| 📦 [FleetFlow](https://github.com/woozz-517/FleetFlow) | 물류 로봇 4대의 창고 시뮬레이터에서 재고 예약과 불합격품 대체 출고 구현 | C++17 · SFML | [▶&nbsp;01:55](https://www.youtube.com/watch?v=afay9RR7FGo "FleetFlow YouTube 시연 영상") |
+| 📈 [PipePressureTest](https://github.com/woozz-517/PipePressureTest) | 배관 압력 검사의 조건 입력부터 판정과 이력 조회까지 재현 | C# · WinForms | [▶&nbsp;03:30](https://www.youtube.com/watch?v=Dp6Opb-wLLM "PipePressureTest YouTube 시연 영상") |
 
 ## 📚 교육 과정과 [실습 코드](https://github.com/woozz-517/Practice)
 
