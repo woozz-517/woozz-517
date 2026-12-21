@@ -18,17 +18,17 @@
 <table>
 <tr>
 <td width="33%" align="center"><a href="https://github.com/woozz-517/MiniFab"><img src="https://raw.githubusercontent.com/woozz-517/woozz-517/main/images/minifab-line-overview.jpg" alt="웨이퍼 모형 검사 라인의 공급기, 검사 벨트, 로봇팔과 마킹 장치" width="195"></a></td>
-<td width="33%" align="center"><a href="https://github.com/woozz-517/ManufacturingInspection"><img src="https://raw.githubusercontent.com/woozz-517/woozz-517/main/images/manufacturing-line-overview.jpg" alt="전자 부품 검사 라인의 카메라, 컨베이어와 분류함" width="195"></a></td>
+<td width="33%" align="center"><a href="https://github.com/woozz-517/Manufacturing"><img src="https://raw.githubusercontent.com/woozz-517/woozz-517/main/images/manufacturing-line-overview.jpg" alt="전자 부품 검사 라인의 카메라, 컨베이어와 분류함" width="195"></a></td>
 <td width="33%" align="center"><a href="https://github.com/woozz-517/TimeBudget"><img src="https://raw.githubusercontent.com/woozz-517/TimeBudget/main/docs/images/auto-allocation.png" alt="TimeBudget 자동 배치 미리보기 화면" width="260"></a></td>
 </tr>
 <tr>
 <td valign="top"><strong><a href="https://github.com/woozz-517/MiniFab">MiniFab</a></strong><br>웨이퍼 모형을 검사하고 판정에 따라 마킹하거나 적재합니다.<br><br><sub>C# · MQTT · USB Serial</sub></td>
-<td valign="top"><strong><a href="https://github.com/woozz-517/ManufacturingInspection">Manufacturing<wbr>Inspection</a></strong><br>전자 부품의 누락 핀을 찾고 판정 근거와 사진을 저장합니다.<br><br><sub>C++ · OpenCV · ASP.NET Core</sub></td>
+<td valign="top"><strong><a href="https://github.com/woozz-517/Manufacturing">Manufacturing</a></strong><br>전자 부품의 누락 핀을 찾고 판정 근거와 사진을 저장합니다.<br><br><sub>C++ · OpenCV · ASP.NET Core</sub></td>
 <td valign="top"><strong><a href="https://github.com/woozz-517/TimeBudget">TimeBudget</a></strong><br>가용시간과 마감일에 맞춰 작업을 나누고 남은 분량을 보여줍니다.<br><br><sub>C# · WinForms · MySQL</sub></td>
 </tr>
 <tr>
 <td align="center"><a href="https://www.youtube.com/watch?v=eWcBXXi4GRo"><strong>▶ 시연 영상 · 08:39</strong></a><br><a href="https://github.com/woozz-517/MiniFab#role">담당 업무</a> · <a href="https://github.com/woozz-517/MiniFab#history">개발 이력</a></td>
-<td align="center"><a href="https://www.youtube.com/watch?v=IWfzISdm600"><strong>▶ 시연 영상 · 06:25</strong></a><br><a href="https://github.com/woozz-517/ManufacturingInspection#role">담당 업무</a> · <a href="https://github.com/woozz-517/ManufacturingInspection#history">개발 이력</a></td>
+<td align="center"><a href="https://www.youtube.com/watch?v=IWfzISdm600"><strong>▶ 시연 영상 · 06:25</strong></a><br><a href="https://github.com/woozz-517/Manufacturing#role">담당 업무</a> · <a href="https://github.com/woozz-517/Manufacturing#history">개발 이력</a></td>
 <td align="center"><a href="https://github.com/woozz-517/TimeBudget#demo">시연</a> · <a href="https://github.com/woozz-517/TimeBudget#role">담당 업무</a> · <a href="https://github.com/woozz-517/TimeBudget#history">개발 이력</a></td>
 </tr>
 </table>
