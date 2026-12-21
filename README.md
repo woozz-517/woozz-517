@@ -41,8 +41,10 @@
 | 📦 [FleetFlow](https://github.com/woozz-517/FleetFlow) | 물류 로봇 4대의 창고 시뮬레이터에서 재고 예약과 불합격품 대체 출고 구현 | C++17 · SFML |
 | 📈 [PipePressureTest](https://github.com/woozz-517/PipePressureTest) | 배관 압력 검사의 조건 입력부터 판정과 이력 조회까지 재현 | C# · WinForms |
 
-## 📚 실습 코드
+## 📚 교육 과정과 실습 코드
 
-[Practice](https://github.com/woozz-517/Practice)에서 언어 기초부터 Windows 화면 개발, 데이터베이스, 영상 처리와 딥러닝까지 분야별 예제를 볼 수 있습니다.
+2026년 6월부터 모블교육센터평생교육원에서 머신비전과 제조 장비 제어 소프트웨어 개발을 배우고 있습니다. 수업에서 작성한 코드는 [Practice](https://github.com/woozz-517/Practice)에 과목별로 정리했습니다.
 
-[언어 기초](https://github.com/woozz-517/Practice#languages) · [Windows · SQL](https://github.com/woozz-517/Practice#desktop) · [영상 처리 · 딥러닝](https://github.com/woozz-517/Practice#vision)
+C# 기초를 익힌 뒤 WinForms에서 [타이머로 진행률을 표시하는 실습](https://github.com/woozz-517/Practice/blob/main/CSharp/FirstForm/Form025.cs#L50-L69)을 했습니다. 이때 배운 타이머를 [배관 압력 검사 시뮬레이터](https://github.com/woozz-517/PipePressureTest/blob/main/src/Forms/Inspection/MainForm.cs#L542-L583)에 적용했습니다. 가압 중에는 현재 압력과 경과 시간을 표시하고, 목표 압력에 도달하면 압력 유지 단계로 넘어갑니다.
+
+[C# 기초](https://github.com/woozz-517/Practice#languages) · [Windows · 통신 · SQL](https://github.com/woozz-517/Practice#desktop) · [영상 처리 · 딥러닝](https://github.com/woozz-517/Practice#vision)
