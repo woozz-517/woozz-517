@@ -25,9 +25,9 @@
 <td width="33%" align="center"><a href="https://github.com/woozz-517/TimeBudget"><img src="https://raw.githubusercontent.com/woozz-517/TimeBudget/main/docs/images/auto-allocation.png" alt="TimeBudget 자동 배치 미리보기 화면" width="260"></a></td>
 </tr>
 <tr>
-<td valign="top"><strong><a href="https://github.com/woozz-517/MiniFab">MiniFab</a></strong><br>웨이퍼 모형을 검사하고 판정에 따라 마킹하거나 적재합니다.<br><br><sub>C# · MQTT · USB Serial</sub></td>
-<td valign="top"><strong><a href="https://github.com/woozz-517/Manufacturing">Manufacturing</a></strong><br>전자 부품의 누락 핀을 찾고 판정 근거와 사진을 저장합니다.<br><br><sub>C++ · OpenCV · ASP.NET Core</sub></td>
-<td valign="top"><strong><a href="https://github.com/woozz-517/TimeBudget">TimeBudget</a></strong><br>가용시간과 마감일에 맞춰 작업을 나누고 남은 분량을 보여줍니다.<br><br><sub>C# · WinForms · MySQL</sub></td>
+<td valign="top"><strong>🏭 <a href="https://github.com/woozz-517/MiniFab">MiniFab</a><br>C#·WPF 기반 웨이퍼 모형 검사·분류 라인 통합 제어 시스템</strong><br>웨이퍼 모형을 검사하고 판정에 따라 마킹하거나 적재합니다.<br><br><sub>C# · MQTT · USB Serial</sub></td>
+<td valign="top"><strong>🔍 <a href="https://github.com/woozz-517/Manufacturing">Manufacturing</a><br>MFC·OpenCV 기반 전자 부품 핀 누락 검사 및 자동 분류 시스템</strong><br>전자 부품의 누락 핀을 찾고 판정 근거와 사진을 저장합니다.<br><br><sub>C++ · OpenCV · ASP.NET Core</sub></td>
+<td valign="top"><strong>📅 <a href="https://github.com/woozz-517/TimeBudget">TimeBudget</a><br>C# 기반 일정 자동 배치 알고리즘</strong><br>가용시간과 마감일에 맞춰 작업을 나누고 남은 분량을 보여줍니다.<br><br><sub>C# · WinForms · MySQL</sub></td>
 </tr>
 <tr>
 <td align="center"><a href="https://www.youtube.com/watch?v=eWcBXXi4GRo"><strong>▶ 시연 영상 · 08:39</strong></a><br><a href="https://github.com/woozz-517/MiniFab#role">담당 업무</a> · <a href="https://github.com/woozz-517/MiniFab#history">개발 이력</a></td>
@@ -40,9 +40,9 @@
 
 | 프로젝트 | 구현 내용 | 주요 기술 | 시연 영상 |
 | --- | --- | --- | :---: |
-| 🕹️ [PerfectPilot](https://github.com/woozz-517/PerfectPilot) | 조종 입력을 TCP로 비행 게임에 보내고, 게임에서 받은 경고를 LED와 부저로 전달 | C# · Godot .NET · Raspberry Pi | [▶&nbsp;05:36](https://www.youtube.com/watch?v=7rziiV-6V5M "PerfectPilot YouTube 시연 영상") |
-| 📦 [FleetFlow](https://github.com/woozz-517/FleetFlow) | 물류 로봇 4대의 창고 시뮬레이터에서 재고 예약과 불합격품 대체 출고 구현 | C++17 · SFML | [▶&nbsp;01:55](https://www.youtube.com/watch?v=afay9RR7FGo "FleetFlow YouTube 시연 영상") |
-| 📈 [PipePressureTest](https://github.com/woozz-517/PipePressureTest) | 배관 압력 검사의 조건 입력부터 판정과 이력 조회까지 재현 | C# · WinForms | [▶&nbsp;03:30](https://www.youtube.com/watch?v=Dp6Opb-wLLM "PipePressureTest YouTube 시연 영상") |
+| 📦 [FleetFlow](https://github.com/woozz-517/FleetFlow)<br>**C++ 기반 다중 로봇 물류 자동화 시뮬레이터** | 물류 로봇 4대의 창고 시뮬레이터에서 재고 예약과 불합격품 대체 출고 구현 | C++17 · SFML | [▶&nbsp;01:55](https://www.youtube.com/watch?v=afay9RR7FGo "FleetFlow YouTube 시연 영상") |
+| 🕹️ [PerfectPilot](https://github.com/woozz-517/PerfectPilot)<br>**Raspberry Pi 조종기와 TCP로 연동하는 3D 비행 게임** | 조종 입력을 TCP로 비행 게임에 보내고, 게임에서 받은 경고를 LED와 부저로 전달 | C# · Godot .NET · Raspberry Pi | [▶&nbsp;05:36](https://www.youtube.com/watch?v=7rziiV-6V5M "PerfectPilot YouTube 시연 영상") |
+| 📈 [PipePressureTest](https://github.com/woozz-517/PipePressureTest)<br>**C#·WinForms 기반 반도체 장비 배관 압력 검사 시뮬레이터** | 배관 압력 검사의 조건 입력부터 판정과 이력 조회까지 재현 | C# · WinForms | [▶&nbsp;03:30](https://www.youtube.com/watch?v=Dp6Opb-wLLM "PipePressureTest YouTube 시연 영상") |
 
 ## 📚 교육 과정
 
