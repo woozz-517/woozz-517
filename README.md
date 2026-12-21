@@ -44,8 +44,10 @@
 | 📦 [FleetFlow](https://github.com/woozz-517/FleetFlow) | 물류 로봇 4대의 창고 시뮬레이터에서 재고 예약과 불합격품 대체 출고 구현 | C++17 · SFML | [▶&nbsp;01:55](https://www.youtube.com/watch?v=afay9RR7FGo "FleetFlow YouTube 시연 영상") |
 | 📈 [PipePressureTest](https://github.com/woozz-517/PipePressureTest) | 배관 압력 검사의 조건 입력부터 판정과 이력 조회까지 재현 | C# · WinForms | [▶&nbsp;03:30](https://www.youtube.com/watch?v=Dp6Opb-wLLM "PipePressureTest YouTube 시연 영상") |
 
-## 📚 교육 과정과 [실습 코드](https://github.com/woozz-517/Practice)
+## 📚 교육 과정
 
 2026년 6월부터 모블교육센터평생교육원에서 머신비전과 제조 장비 제어 소프트웨어 개발을 배우고 있습니다.
 
 C 언어로 제어문, 함수, 배열, 포인터 등 프로그래밍 기초를 익혔습니다. C#으로는 자료구조와 WinForms 화면 개발, MySQL 연동을 실습했습니다. C++을 활용한 TCP 통신과 OpenCV 영상 처리, Python 기반 딥러닝도 배웠습니다.
+
+**[📂 실습 코드 바로가기](https://github.com/woozz-517/Practice)**
