@@ -40,7 +40,7 @@
 
 | 프로젝트 | 구현 내용 | 주요 기술 | 시연 영상 |
 | --- | --- | --- | :---: |
-| 📦 [FleetFlow](https://github.com/woozz-517/FleetFlow)<br>**C++ 기반 다중 로봇 물류 자동화 시뮬레이터** | 물류 로봇 4대의 창고 시뮬레이터에서 재고 예약과 불합격품 대체 출고 구현 | C++17 · SFML | [▶&nbsp;01:55](https://www.youtube.com/watch?v=afay9RR7FGo "FleetFlow YouTube 시연 영상") |
+| 📦 [FleetFlow](https://github.com/woozz-517/FleetFlow)<br>**C++·SFML 기반 다중 로봇 물류 자동화 시뮬레이터** | 물류 로봇 4대의 창고 시뮬레이터에서 재고 예약과 불합격품 대체 출고 구현 | C++17 · SFML | [▶&nbsp;01:55](https://www.youtube.com/watch?v=afay9RR7FGo "FleetFlow YouTube 시연 영상") |
 | 🕹️ [PerfectPilot](https://github.com/woozz-517/PerfectPilot)<br>**Raspberry Pi 조종기와 TCP로 연동하는 3D 비행 게임** | 조종 입력을 TCP로 비행 게임에 보내고, 게임에서 받은 경고를 LED와 부저로 전달 | C# · Godot .NET · Raspberry Pi | [▶&nbsp;05:36](https://www.youtube.com/watch?v=7rziiV-6V5M "PerfectPilot YouTube 시연 영상") |
 | 📈 [PipePressureTest](https://github.com/woozz-517/PipePressureTest)<br>**C#·WinForms 기반 반도체 장비 배관 압력 검사 시뮬레이터** | 배관 압력 검사의 조건 입력부터 판정과 이력 조회까지 재현 | C# · WinForms | [▶&nbsp;03:30](https://www.youtube.com/watch?v=Dp6Opb-wLLM "PipePressureTest YouTube 시연 영상") |
 
