@@ -4,7 +4,7 @@
 
 반도체 장비 Hook-up 배관 설치에 참여했으며, 배관 도통·가압 검사와 연결부 체결 상태 검수, 배관 내부 파티클 검사를 담당했습니다. 현장에서 장비가 움직이는 모습을 보면서 어떤 신호를 주고받고, 어떤 조건에서 다음 동작으로 넘어가는지 궁금해졌습니다.
 
-이후 C#으로 장비 간 통신과 공정 제어, 장애 복구 기능을 구현하고 C++과 OpenCV로 전자부품의 핀 누락을 검출했습니다.
+이후 C# 라인 컨트롤러에서 MQTT와 USB 시리얼로 장비를 연동하고, 웨이퍼별 공정 추적과 MES 이력 재전송을 구현했습니다. C++과 OpenCV로는 IC의 누락 핀 위치를 검출했습니다.
 
 앞으로 작업자가 장비 상태와 정지 원인을 쉽게 파악할 수 있는 제어 소프트웨어를 만드는 개발자로 성장해 나가겠습니다.
 
@@ -27,9 +27,9 @@
 <td width="33%" align="center"><a href="https://github.com/woozz-517/TimeBudget"><img src="https://raw.githubusercontent.com/woozz-517/TimeBudget/main/docs/images/auto-allocation.png" alt="TimeBudget 자동 배치 미리보기 화면" width="260"></a></td>
 </tr>
 <tr>
-<td valign="top"><strong>🏭 <a href="https://github.com/woozz-517/MiniFab">MiniFab</a><br>C#·WPF 기반 웨이퍼 모형 검사·분류 라인 통합 제어 시스템</strong><br>웨이퍼 모형을 검사하고 판정에 따라 마킹하거나 적재합니다.<br><br><sub>C# · MQTT · USB Serial</sub></td>
-<td valign="top"><strong>🔍 <a href="https://github.com/woozz-517/Manufacturing">Manufacturing</a><br>MFC·OpenCV 기반 전자 부품 핀 누락 검사 및 자동 분류 시스템</strong><br>전자 부품의 누락 핀을 찾고 판정 근거와 사진을 저장합니다.<br><br><sub>C++ · OpenCV · ASP.NET Core</sub></td>
-<td valign="top"><strong>📅 <a href="https://github.com/woozz-517/TimeBudget">TimeBudget</a><br>C# 기반 일정 자동 배치 알고리즘</strong><br>가용시간과 마감일에 맞춰 작업을 나누고 남은 분량을 보여줍니다.<br><br><sub>C# · WinForms · MySQL</sub></td>
+<td valign="top"><strong>🏭 <a href="https://github.com/woozz-517/MiniFab">MiniFab</a><br>C#·WPF 기반 웨이퍼 모형 검사·분류 라인 통합 제어 시스템</strong><br>웨이퍼별 위치와 판정을 추적하고 로봇 적재와 불량 다이 마킹을 제어했습니다.<br><br><sub>C# · MQTT · USB Serial</sub></td>
+<td valign="top"><strong>🔍 <a href="https://github.com/woozz-517/Manufacturing">Manufacturing</a><br>MFC·OpenCV 기반 전자 부품 핀 누락 검사 및 자동 분류 시스템</strong><br>IC 측면 검사로 누락 핀을 찾고 판정과 사진을 저장·조회하는 API를 개발했습니다.<br><br><sub>C++ · OpenCV · ASP.NET Core</sub></td>
+<td valign="top"><strong>📅 <a href="https://github.com/woozz-517/TimeBudget">TimeBudget</a><br>C# 기반 일정 자동 배치 알고리즘</strong><br>가용 시간에 맞춰 일정을 자동 배치하고 저장 직전 입력 변경을 감지했습니다.<br><br><sub>C# · WinForms · MySQL</sub></td>
 </tr>
 <tr>
 <td align="center"><a href="https://www.youtube.com/watch?v=eWcBXXi4GRo"><strong>▶ 시연 영상 · 08:39</strong></a><br><a href="https://github.com/woozz-517/MiniFab#role">담당 업무</a> · <a href="https://github.com/woozz-517/MiniFab#history">개발 이력</a></td>
